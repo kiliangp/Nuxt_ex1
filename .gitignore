@@ -1,0 +1,21 @@
+# Nuxt dev/build output
+.nuxt
+.output
+.data
+dist
+
+# Node
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+*.local
+
+# Env
+.env
+.env.*
+!.env.example
